@@ -1,4 +1,4 @@
 window.MARTPO_CONFIG = {
-  url: 'DÁN_PROJECT_URL_SUPABASE',
-  anonKey: 'DÁN_PUBLISHABLE_KEY_SUPABASE'
+  url: 'https://xuzkkrfbthkjihzyrbij.supabase.co',
+  anonKey: 'sb_publishable_WM-XpzTAFYYBvWsSqwMWxg_5F3WE40W'
 };
